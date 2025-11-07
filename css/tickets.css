@@ -1,0 +1,735 @@
+/*  Global Styles  */
+*,
+::before,
+::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: 'Homemade Apple', cursive;
+    font-family: 'IBM Plex Serif', serif;
+    font-family: 'IBM Plex Sans', sans-serif;
+    position: relative;
+    color: #FFF;
+    overflow:scroll;
+   
+}
+
+h2, h3, p {
+    margin: 0;
+}
+
+a {
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    border-radius: 7px;
+    color: #FFF;
+    display: flex;
+    align-items: center;
+    transition: 400ms;
+}
+
+:root {
+    --clrorange: #FF9806;
+    --clrpink: #b72750;
+    --clrpurple: #262450;
+}
+
+/*  header and nav  */
+.container {
+    width: 100%;
+    height: 1070px;
+    background-color: var(--clrpurple);
+    position: relative;
+}
+
+.header-container {
+    width: 100%;
+    height: 70px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.header__mobile-logo {
+    display: none;
+}
+
+.date {
+    font-size: 16px;
+}
+
+.header-container ul {
+    height: 100%;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.header-container ul > li {
+    display: flex;
+    margin: 0 20px;
+}
+
+li {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    margin: 0 10px;
+    list-style-type: none;
+}
+
+.language-selector {
+    height: 100%;
+}
+
+.langdef {
+    width: 100%;
+    height: 100%;
+    font-size: medium;
+    letter-spacing: 0.1rem;
+    background-color: transparent;
+    font-size: 14px;
+    position: relative;
+    background-color: transparent;
+}
+
+.submenu1 {
+    min-width: 130px;
+    height: 60px;
+    margin: 1px;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0.1rem;
+    border-radius: 7px;
+    background-color: #FFF;
+    display: none;
+    transition: 300ms;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 50;
+}
+
+.submenu1 > .sublang {
+    height: 100%;
+    display: flex;
+    border-radius: 7px;
+    justify-content: center;
+    align-items: center;
+}
+
+.submenu1 > .sublang > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+}
+
+.langdef:hover .submenu1 {
+    display: block;
+}
+
+.submenu1:hover {
+    color: #FFF;
+    background-color: var(--clrpink);
+    border: 1px solid var(--clrpink);
+}
+
+.submenu1:hover > a {
+    background-color: var(--clrpink);
+    border: 1px solid var(--clrpink);
+}
+
+.submenu1:hover .sublang > a {
+    color: #FFF;
+}
+
+.line {
+    width: 40%;
+    height: 1px;
+    background-color: #ffffff43;
+    display: flex;
+    margin: auto;
+}
+
+.toggle {
+    font-size: 30px;
+    display: none;
+    cursor: pointer;
+}
+
+.toggle-menu {
+    width: 100%;
+    height: 500px;
+    display: none;
+    transition: 300ms;
+    z-index: 50;
+    position: absolute;
+    top: 70px;
+    left: -20px;
+}
+
+.toggle-menu ul {
+    width: 100%;
+    height: 100%;
+    transition: 300ms;
+    z-index: 999998;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.toggle-menu ul > li {
+    width: 100%;
+    height: 100%;
+    background-color: #FFF;
+    z-index: 999998;
+}
+
+.toggle-menu ul > li > a {
+    display: flex;
+    font-size: 22px;
+    font-weight: 600;
+    justify-content: center;
+    color: var(--clrpurple);
+}
+
+.nav {
+    height: 90px;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.02);
+    justify-content: space-evenly;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.nav .festival-nav-menu {
+    height: 100%;
+    display: flex;
+}
+
+.nav .festival-nav-menu > li > a {
+    height: 100%;
+    font-size: 18px;
+    padding: 0 22px;
+    font-weight: 500;
+    display: flex;
+}
+
+.festival-nav-menu li {
+    position: relative;
+}
+
+.submenu2 {
+    font-size: 18px;
+    font-weight: 400;
+    border-radius: 7px;
+    overflow: hidden;
+    background-color: #FFF;
+    display: none;
+    transition: 300ms;
+    z-index: 50;
+    position: absolute;
+    top: 100%;
+    padding: 0;
+    width: 100%;
+}
+
+.submenu2 > ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.submenu > ul > li {
+    width: 100%;
+    height: 100%;
+}
+
+.submenu2 > ul > li {
+    margin: 0;
+    transition: 300ms;
+}
+
+.submenu2 a {
+    width: 100%;
+    height: 100%;
+    color: #000;
+    font-size: 10px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.item a span {
+    width: 100%;
+    height: 100%;
+}
+
+.submenu2 li:hover, .submenu2 li:hover a {
+    color: #FFF !important;
+    background-color: var(--clrpink);
+}
+
+.buttons {
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.buttons a:hover {
+    color: var(--clrorange);
+}
+
+.btn {
+    background-color: transparent;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.btnbtn > a {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    transition: 500ms;
+    border-radius: 8px;
+    background-color: var(--clrorange);
+    border: 3px solid var(--clrorange);
+}
+
+.btn:hover a {
+    background-color: transparent;
+}
+
+.festival-nav-menu li:hover > .submenu2 {
+    display: block;
+}
+
+.buttons > a,
+.header-container .header__utility_nav > li > a:hover,
+.nav ul li > a:hover {
+    color: var(--clrorange);
+}
+
+/*  end of header and nav  */
+.big-title {
+    width: 100%;
+    font-family: 'IBM Plex Serif';
+    font-size: 5rem;
+    padding: 2rem 150px;
+}
+
+/*  Pricing Section  */
+.pricing-section {
+    background-color: var(--clrpurple);
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 2.7rem;
+    padding: 3rem 2rem;
+}
+
+.pricing-card {
+    background-color: #2c2663;
+    border-radius: 12px;
+    flex: 1 1 300px;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pricing-card.recommended {
+    border: 3px solid #FF9806;
+    position: relative;
+}
+
+.recommended-label {
+    font-family: 'IBM Plex Serif';
+    background: #4a3fb4;
+    color: #fff;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.5rem 0.7rem;
+    border-radius: 6px;
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.pricing-header {
+    font-family: "Homemade Apple", cursive;
+    font-size: 2.7rem;
+    margin: 2rem 0 0rem;
+}
+
+.pricing-decoration {
+    margin-bottom: 1rem;
+}
+
+/*  Grey Divider  */
+.pricing-divider {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.096);
+    margin: 1.5rem auto;
+    width: 80%;
+}
+
+.pricing-description {
+    font-family: 'IBM Plex Sans';
+    font-size: 1.3rem;
+    line-height: 1.4;
+    padding: 3rem 1rem 5rem;
+    align-items: center;
+    color: #ddd;
+}
+
+.pricing-price {
+    font-size: 60px;
+    font-family: 'IBM Plex Sans';
+    font-weight: bold;
+    cursor: pointer;
+    padding: 2rem 0;
+}
+
+.pricing-card.free .pricing-price,
+.pricing-card.full .pricing-price {
+    background: #b72750;
+}
+
+.pricing-card.visitor .pricing-price {
+    background: #FF9806;
+}
+
+.pricing-button {
+    display: block;
+    font-size: 1.5rem;
+    background: transparent;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 0 0 9px 9px;
+    padding: 10px 10px 40px;
+}
+
+.pricing-card.free .pricing-button,
+.pricing-card.full .pricing-button {
+    background: #b72750;
+}
+
+.pricing-card.visitor .pricing-button {
+    background: #FF9806;
+}
+
+.pricing-part {
+    border-radius: 10px;
+}
+
+.pricing-part:hover {
+    filter: brightness(1.1);
+    transition: 0.5s;
+}
+
+/* Purchase and Add-to-Cart Styles */
+
+.purchase {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.add-to-cart-container {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 0rem 0rem 1.5rem 3rem;
+}
+
+.cart-btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 70px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-btn:focus {
+    outline: none;
+}
+
+.cart-btn:hover {
+    background-color: #f0f0f035;
+    transition: 0.5s ease;
+}
+
+.minus {
+    border-right: 1px solid #ccc;
+    font-size: 2rem;
+}
+
+.plus {
+    border-left: 1px solid #ccc;
+    font-size: 2rem;
+}
+
+.item-count {
+    font-weight: normal;
+    font-size: 2rem;
+    color: #ffffff;
+    width: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fa-shopping-cart {
+    font-size: 1.2rem;
+    color: white;
+    margin-left: 10px;
+}
+
+/*  Ticket Section  */
+#card1{
+    background-color: var(--clrpurple);
+    padding-bottom: 3rem;
+}
+#card2{
+    background-image: linear-gradient(to bottom, var(--clrpurple), #110f25);
+    padding-bottom: 100px;
+}
+.ticket-card {
+    background-color: #2c2663;
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 1450px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.ticket-header {
+    display: flex;
+    height: 230px;
+    justify-content: flex-end;
+    align-items: center;
+    flex-direction: row;
+}
+
+.ticket-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 0rem;
+    flex: 2;
+}
+
+.ticket-title {
+    font-family: 'Homemade Apple', cursive;
+    font-size: 3rem;
+}
+
+.ticket-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    font-size: 1.1rem;
+    line-height: 1.3rem;
+    letter-spacing: 0.15rem;
+    color: #ddd;
+}
+
+.ticket-details h3 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.3rem;
+    color: #bbb;
+}
+
+.ticket-price {
+    flex: 0.5;
+    background: #b72750;
+    border-radius: 0 12px 0 0;
+    display: flex;
+    height: 230px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    text-align: center;
+}
+
+.ticket-price:hover {
+    filter: hue-rotate(280deg) saturate(94%) contrast(110%) sepia(20%);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.ticket-price h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    padding-top: 50px;
+    margin-bottom: 1rem;
+}
+
+.ticket-button {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 0.8rem 1.5rem;
+    justify-content: center;
+    border-radius: 6px;
+}
+
+.ticket-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0;
+    overflow: visible;
+}
+
+.ticket-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.ticket-gallery img:hover {
+    transform: scale(1.1);
+}
+
+.ticket-photo {
+    overflow: hidden;
+}
+
+/*  Responsive   */
+@media (max-width: 768px) {
+    .pricing-section {
+        flex-direction: column;
+        align-items: center;
+    }
+    .big-title {
+        padding: 2rem 10px;
+    }
+    .ticket-header {
+        flex-direction: column;
+    }
+
+    .ticket-price {
+        border-radius: 0 0 12px 12px;
+        width: 100%;
+    }
+}
+.festival-footer {
+  background-image: linear-gradient(to bottom, var(--clrpurple), #110f25);
+  background: url(../images/footer-flower-bg.png) no-repeat center center / cover;
+  padding: 40px 20px 20px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+  text-align: left;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-column.center {
+  align-items: center;
+  text-align: center;
+}
+
+.footer-column.right {
+  align-items:normal;
+  text-align: center;
+  margin:0 auto;
+}
+
+.footer-title {
+  font-size: 30px;
+  color: #ff9900;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.footer-text {
+  font-size: 14px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin: 4px 0;
+}
+
+.footer-links a {
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #ff9900;
+}
+
+.footer-logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.footer-art {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;  /* عکس‌ها در وسط */
+  padding-top: 100px;
+  gap: 250px;                /* فاصله بین عکس‌ها */
+}
+
+.footer-art img {
+  max-width: 250px;
+  height: auto;
+}
+

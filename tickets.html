@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/tickets.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="node_modules/font-awesome/css/font-awesome.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <title>Festival Passes</title>
+</head>
+
+<body>
+
+  <div class="main">
+    <!-- nav-->
+    <div class="container">
+      <div id="header">
+        <div class="header-container">
+          <div class="header__mobile-logo">
+            <a href="#"><img class="responsive" src="images/avada-festival-logo.png" alt=""></a>
+          </div>
+          <div class="date"> Oct 31 &nbsp; — &nbsp; Nov 02</div>
+          <ul class="header__utility_nav">
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">VOLUNTEERS</a></li>
+            <li><a href="#">SPONSORS</a></li>
+          </ul>
+          <div class="language-selector">
+            <div class="langdef"><a href="">ENGLISH<span><i class="fa fa-chevron-down"></i></span></a>
+              <div class="submenu1 animate__animated animate__fadeInUp">
+                <div class="sublang"><a href="#">SPANISH</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="toggle">
+            <i class="fa fa-bars"></i>
+            <div class="toggle-menu">
+              <ul>
+                <li><a href="#">Program <span><i class="fa fa-chevron-down"></i></span></a></li>
+                <li><a href="#">Schedule</a></li>
+                <li><a href="#">Planning <span><i class="fa fa-chevron-down"></i></span></a></li>
+                <li><a href="#">Buy Tickets</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Volunteers</a></li>
+                <li><a href="#">Sponsors</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="line"></div>
+      <div class="nav">
+        <div class="logo">
+          <a href="index.html"><img class="responsive" src="images/avada-festival-logo.png" alt=""></a>
+        </div>
+        <ul class="festival-nav-menu">
+          <li id="program"><a href="#">Program<span><i class="fa fa-chevron-down"></i></span></a>
+            <div class="submenu2 animate__animated animate__fadeInUp">
+              <ul>
+                <li class="item" id="item1"><a href="#"><span>Simple Cards</span></a></li>
+                <li class="item" id="item2"><a href="#"><span>Medium Cards</span></a></li>
+                <li class="item" id="item3"><a href="#"><span>Large Cards</span></a></li>
+              </ul>
+            </div>
+          </li>
+          <li id="Schedule"><a href="#">Schedule<span><i class="fa fa-chevron-down"></i></span></a>
+            <div class="submenu2 animate__animated animate__fadeInUp">
+              <ul>
+                <li class="item" id="item4"><a href="#"><span>Even Post Square</span></a></li>
+                <li class="item" id="item5"><a href="#"><span>Event Post Circle</span></a></li>
+              </ul>
+            </div>
+          </li>
+          <li id="Planning"><a href="#">Planning<span><i class="fa fa-chevron-down"></i></span></a>
+            <div class="submenu2 animate__animated animate__fadeInUp">
+              <ul>
+                <li class="item" id="item6"><a href="#"><span>Single Post</span></a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+        <div class="buttons">
+          <div class="btn1">
+            <a href="./tickets.html">Buy Tickets</a>
+          </div>
+          <div class="btn2">
+            <a href="./login.html">contact us</a>
+          </div>
+        </div>
+      </div>
+      <!-- end of nav-->
+      <h2 class="big-title">Get your tickets</h2>
+      <!-- Pricing Section -->
+      <section class="pricing-section animate__animated animate__fadeInUp">
+        <div class="pricing-card free">
+          <h2 class="pricing-header">Free Pass</h2>
+          <hr class="pricing-divider" />
+          <p class="pricing-description">
+            Proin efficitur lacus lorem, non fermentum enim venenatis nec.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Vestibulum nec urna.
+          </p>
+          <div class="pricing-part" style="background-color: #b72750;">
+            <div class="pricing-price">free</div>
+            <div class="purchase">
+              <a href="#" class="pricing-button">Buy Tickets</a>
+              <div class="add-to-cart-container">
+                <button class="cart-btn minus">-</button>
+                <span class="item-count">0</span>
+                <button class="cart-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-card visitor recommended">
+          <div class="recommended-label">Recommended</div>
+          <h2 class="pricing-header" style="margin-bottom:-1.5rem;">Visitor</h2>
+          <!-- SVG Decoration -->
+          <span class="pricing-decoration">
+            <svg xmlns="http://www.w3.org/2000/svg" width="220" height="30" viewBox="0 0 160 27" fill="none">
+              <path d="M5 16 Q 90 -5 155 5" stroke="#FF9806" stroke-width="4" stroke-linecap="round"/>
+              <path d="M20 22 Q 80 -3 145 17" stroke="#FF9806" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <!-- Grey Divider -->
+          <hr class="pricing-divider" />
+          <p class="pricing-description">
+            Proin efficitur lacus lorem, non fermentum enim venenatis nec.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Vestibulum nec urna.
+          </p>
+          <div class="pricing-part" style="background-color: #FF9806;">
+            <div class="pricing-price">$199</div>
+            <div class="purchase">
+              <a href="#" class="pricing-button">Buy Tickets</a>
+              <div class="add-to-cart-container">
+                <button class="cart-btn minus">-</button>
+                <span class="item-count">0</span>
+                <button class="cart-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-card full">
+          <h2 class="pricing-header">Full Pass</h2>
+          <hr class="pricing-divider" />
+          <p class="pricing-description">
+            Proin efficitur lacus lorem, non fermentum enim venenatis nec.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Vestibulum nec urna.
+          </p>
+          <div class="pricing-part" style="background-color: #b72750;">
+            <div class="pricing-price">$299</div>
+            <div class="purchase">
+              <a href="#" class="pricing-button">Buy Tickets</a>
+              <div class="add-to-cart-container">
+                <button class="cart-btn minus">-</button>
+                <span class="item-count">0</span>
+                <button class="cart-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ticket Section -->
+      <section class="ticket-section">
+
+        <div id="card1">
+          <h2 class="big-title">More Events Passes</h2>
+          <div class="ticket-card" style="margin:0 auto;">
+            <div class="ticket-header">
+              <div class="ticket-info">
+                <h2 class="ticket-title">Full Pass</h2>
+                <div class="ticket-details">
+                  <div class="ticket-detail">
+                    <h3>Hours and Dates</h3>
+                    <p>02 November<br>8:00am – 20:00pm</p>
+                  </div>
+                  <div class="ticket-detail">
+                    <h3>Place</h3>
+                    <p>San Miguel de Allende,<br>Guanajuato</p>
+                  </div>
+                </div>
+              </div>
+              <div class="ticket-price" style="background-color: #b72750;">
+                <h2>$299</h2>
+                <a href="#" class="ticket-button">Buy Tickets</a>
+              </div>
+            </div>
+            <div class="ticket-gallery">
+              <div class="ticket-photo"><img src="images/the-diablitos-e1572269884929-400x400.jpg" alt="Skull"></div>
+              <div class="ticket-photo"><img src="images/rhyming-comp-e1572269463850-400x400.jpg" alt="Neon"></div>
+              <div class="ticket-photo"><img src="images/magic-hacienda.jpg" alt="Face Paint"></div>
+            </div>
+          </div>
+        </div>
+        <div id="card2">
+          <div class="ticket-card" style="margin: 0 auto;">
+            <div class="ticket-header">
+              <div class="ticket-info">
+                <h2 class="ticket-title">Visitor</h2>
+                <div class="ticket-details">
+                  <div class="ticket-detail">
+                    <h3>Hours and Dates</h3>
+                    <p>02 November<br>8:00am – 20:00pm</p>
+                  </div>
+                  <div class="ticket-detail">
+                    <h3>Place</h3>
+                    <p>San Miguel de Allende,<br>Guanajuato</p>
+                  </div>
+                </div>
+              </div>
+              <div class="ticket-price" style="background-color:#e75b35;">
+                <h2>$199</h2>
+                <a href="#" class="ticket-button">Buy Tickets</a>
+              </div>
+            </div>
+            <div class="ticket-gallery">
+              <div class="ticket-photo"><img src="images/huapango-dance-e1572270083905-400x400.jpg" alt="Dancing"></div>
+              <div class="ticket-photo"><img src="images/cempasuchitl-e1572270200460-400x400.jpg" alt="Body Paint"></div>
+              <div class="ticket-photo"><img src="images/rhyming-comp-e1572269463850-400x400.jpg" alt="Neon"></div>
+            </div>
+          </div>
+        </div>
+    </section>
+      <footer class="festival-footer">
+  <div class="footer-container">
+    
+    <!-- ستون چپ -->
+    <div class="footer-column">
+      <h2 class="footer-title">Questions</h2>
+      <p class="footer-text">hey@yourcompany.com</p>
+      
+      <h2 class="footer-title">About</h2>
+      <ul class="footer-links">
+        <li><a href="#">Practical Info</a></li>
+        <li><a href="#">News & Features</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+
+    <!-- ستون وسط -->
+    <div class="footer-column center">
+      <div class="logo">
+        <a href="index.html"><img src="./images/footer-logo-fest-200x210.png" class="footer-logo"></a>
+      </div>
+      <h2 class="footer-title">Culture</h2>
+      <ul class="footer-links">
+        <li><a href="#">Our Traditions</a></li>
+        <li><a href="#">The Offerings</a></li>
+        <li><a href="#">Fun Facts</a></li>
+      </ul>
+    </div>
+
+    <!-- ستون راست -->
+    <div class="footer-column right">
+      <h2 class="footer-title">Sponsor</h2>
+      <p class="footer-text">sponsor@yourcompany.com</p>
+      
+      <h2 class="footer-title">More</h2>
+      <ul class="footer-links">
+        <li><a href="#">Donations</a></li>
+        <li><a href="#">Volunteer</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- تصویر تزیینی پایین -->
+  <div class="footer-art">
+   <div class="abstract1"><img src="./images/abstract-lines-200x28.png" alt="" ></div>
+   <div class="smalloffernda"><img src="./images/small-ofrenda-600x370 (1).png" alt="Festival Offerings"></div>
+   <div class="abstract2">  <img src="./images/abstract-lines-200x28.png" alt="" ></div>
+  </div>
+</footer>
+    </div>
+  </div>
+  <script src="tickets.js"></script>
+</body>
+</html>
